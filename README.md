@@ -1,6 +1,6 @@
-### Welcome to my corner of GitHub — I'm zaraferreira63 👋
+### Welcome to my corner of GitHub — I'm Zara Ferreira 👋
 
-I build things for the web and write about what breaks — keeping it simple. Based in Pati.
+Shipping pragmatic web apps with minimal dependencies — kept simple on purpose. Based in Pati, Indonesia.
 
 <table>
   <tr>
@@ -12,9 +12,9 @@ I build things for the web and write about what breaks — keeping it simple. Ba
         <li>⚡ Fun fact: I prefer boring solutions that work</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Flask-9ca3af?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-        <img src="https://img.shields.io/badge/SQLAlchemy-9ca3af?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
-        <img src="https://img.shields.io/badge/Alembic-9ca3af?style=for-the-badge&logoColor=white" alt="Alembic" />
+        <img src="https://img.shields.io/badge/Astro-be6fe0?style=for-the-badge&logo=astro&logoColor=white" alt="Astro" />
+        <img src="https://img.shields.io/badge/Tailwind-be6fe0?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind" />
+        <img src="https://img.shields.io/badge/Shiki-be6fe0?style=for-the-badge&logoColor=white" alt="Shiki" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -26,15 +26,15 @@ I build things for the web and write about what breaks — keeping it simple. Ba
 
 **Currently**
 
-- 🛠️ rebuilding a tool nobody asked for
-- 📚 reading source instead of docs
-- ☕ too many tabs, one window
+- 🐛 chasing a bug that only shows up on Fridays
+- 🎧 coding along to a lo-fi playlist
+- 📝 writing the docs nobody wrote
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/zaraferreira63?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/zaraferreira63"><img src="https://img.shields.io/badge/GitHub-@zaraferreira63-9ca3af?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/zaraferreira63"><img src="https://img.shields.io/badge/GitHub-@zaraferreira63-be6fe0?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>If any of my repos helps you, drop a star — it means a lot.</sub>
+<sub>Thanks for stopping by — if you found a bug, that is a feature request in disguise.</sub>
